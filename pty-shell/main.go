@@ -11,9 +11,9 @@ import (
 )
 
 /*
-     Stdin  -->Write() |In----------------------------------------Out| Read()
-                       | pty-master----Line-Discipline-----pty-slave | <------> shell
-     Stdout <--Read()  |Out----------------------------------------In| Write()
+	Stdin  -->Write() |In----------------------------------------Out| Read()
+	                  | pty-master----Line-Discipline-----pty-slave | <------> shell
+	Stdout <--Read()  |Out----------------------------------------In| Write()
 
 In  -> Writer, can write to, writable
 Out -> Reader, can read from, readable

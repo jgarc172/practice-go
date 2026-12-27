@@ -8,11 +8,12 @@ import (
 )
 
 /*
- program to copy stdin to stdout with redirection
- examples:
-  $ go run .
-  $ go run . > in.txt
-  $ go run . < in.txt > out.txt
+program to copy stdin to stdout with redirection
+examples:
+
+	$ go run .
+	$ go run . > in.txt
+	$ go run . < in.txt > out.txt
 */
 func main() {
 	scanLines(os.Stdin, os.Stdout)
@@ -23,6 +24,6 @@ func main() {
 func scanLines(r io.Reader, w io.Writer) {
 	sc := bufio.NewScanner(r)
 	for sc.Scan() {
-		fmt.Fprintln(w, sc.Text())
+		_, _ = fmt.Fprintln(w, sc.Text())
 	}
 }

@@ -7,11 +7,12 @@ import (
 )
 
 /*
- program to copy stdin to stdout with redirection
- examples:
-  $ go run .
-  $ go run . > in.txt
-  $ go run . < in.txt > out.txt
+program to copy stdin to stdout with redirection
+examples:
+
+	$ go run .
+	$ go run . > in.txt
+	$ go run . < in.txt > out.txt
 */
 func main() {
 	readAll(os.Stdin, os.Stdout)

@@ -8,11 +8,12 @@ import (
 )
 
 /*
- program to copy stdin to stdout with redirection
- examples:
-  $ go run .
-  $ go run . > in.txt
-  $ go run . < in.txt > out.txt
+program to copy stdin to stdout with redirection
+examples:
+
+	$ go run .
+	$ go run . > in.txt
+	$ go run . < in.txt > out.txt
 */
 func main() {
 	readLines(os.Stdin, os.Stdout)
@@ -24,9 +25,11 @@ func readLines(r io.Reader, w io.Writer) {
 	br := bufio.NewReader(r)
 	for {
 		line, err := br.ReadString('\n')
-		if err != nil || err == io.EOF {
+		if len(line) > 0 {
+			_, _ = fmt.Fprint(w, line)
+		}
+		if err != nil {
 			break
 		}
-		fmt.Fprint(w, line)
 	}
 }

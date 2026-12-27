@@ -1,1 +1,6 @@
 explore/*
+tasks.txt
+*.exe
+*.test
+.idea/
+.vscode/

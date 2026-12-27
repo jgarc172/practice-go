@@ -9,9 +9,9 @@ import (
 )
 
 /*
- go routine -->Write() |In----------------------------------------Out| Read()
-                       | pty-master----Line-Discipline-----pty-slave | <------> grep
-     Stdout <--Read()  |Out----------------------------------------In| Write()
+	go routine -->Write() |In----------------------------------------Out| Read()
+	                      | pty-master----Line-Discipline-----pty-slave | <------> grep
+	    Stdout <--Read()  |Out----------------------------------------In| Write()
 
 In  -> Writer, can write to, writable
 Out -> Reader, can read from, readable
