@@ -3,6 +3,11 @@
 This exercise contains a Go program with an empty `main` function. It can be
 run directly, but it produces no output.
 
+## New Concepts
+
+- `package main` and the `main` function define an executable program.
+- `go run` runs a program; `go build` compiles it into an executable.
+
 Run these commands from the repository root, in this order:
 
 ```sh

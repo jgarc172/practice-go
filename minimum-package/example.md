@@ -3,6 +3,11 @@
 This exercise contains a package named `hello`, but it does not contain a
 `main` function. A package cannot be run directly.
 
+## New Concepts
+
+- A package groups Go source files under one package name.
+- A library package can be built and tested, but needs a `main` function to run.
+
 Run these commands from the repository root, in this order:
 
 ```sh

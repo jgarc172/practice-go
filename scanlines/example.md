@@ -3,6 +3,12 @@
 This exercise uses `bufio.Scanner` to read and write input line by line. Run
 these commands from the repository root.
 
+## New Concepts
+
+- `bufio.Scanner` reads input as a sequence of tokens.
+- `Scan` advances to the next token, and `Text` returns the current token.
+- The default scanner token size is limited.
+
 Run the tests:
 
 ```sh

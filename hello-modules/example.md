@@ -3,6 +3,12 @@
 This exercise is a package, not an executable: it has no `main` function, so
 it cannot be run with `go run`. It imports the `rsc.io/quote` module.
 
+## New Concepts
+
+- `import` makes declarations from another package available.
+- Go modules record external dependencies.
+- Exported functions and tests use names beginning with a capital letter.
+
 Run its test:
 
 ```sh

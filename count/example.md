@@ -3,6 +3,13 @@
 By default, this exercise counts words from standard input. The `-l` option
 counts lines instead. Run these commands from the repository root.
 
+## New Concepts
+
+- `flag.FlagSet` defines command-line options such as `-l`.
+- `bufio.Scanner` can split input into words or lines.
+- A helper function can count scanned items independently of the command-line
+  program.
+
 Run the tests:
 
 ```sh

@@ -3,6 +3,13 @@
 This exercise reads each line with a buffered reader and writes it to standard
 output. Run these commands from the repository root.
 
+## New Concepts
+
+- `bufio.Reader` adds buffering around an `io.Reader`.
+- `ReadString` reads through a chosen delimiter and may return data together
+  with an error at the end of input.
+- Writers can receive each line as it is read.
+
 Run the tests:
 
 ```sh

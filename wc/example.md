@@ -3,6 +3,12 @@
 This exercise counts words from standard input. Run these commands from the
 repository root.
 
+## New Concepts
+
+- `bufio.Scanner` can split input into words with `bufio.ScanWords`.
+- A function can accept an `io.Reader` to process input from different sources.
+- Standard input makes command-line programs easy to use in pipelines.
+
 Run the tests:
 
 ```sh

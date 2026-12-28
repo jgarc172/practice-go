@@ -3,6 +3,12 @@
 This exercise sends an HTTP `HEAD` request to a TCP address and prints the
 response. It is not a full HTTP client and does not use HTTPS.
 
+## New Concepts
+
+- `net.Dial` opens a TCP connection to an address.
+- HTTP is a text protocol sent over a network connection.
+- `defer` is useful for closing a connection when a function returns.
+
 Run the package tests:
 
 ```sh

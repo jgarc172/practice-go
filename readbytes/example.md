@@ -3,6 +3,13 @@
 This exercise reads input in chunks of up to 16 bytes and writes each chunk to
 standard output. Run these commands from the repository root.
 
+## New Concepts
+
+- A byte slice stores the data being read.
+- `io.Reader.Read` returns both a byte count and an error; a read can return
+  fewer bytes than the buffer can hold.
+- Check the byte count before using the buffer contents.
+
 Run the tests:
 
 ```sh
