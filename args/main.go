@@ -2,16 +2,24 @@ package main
 
 import (
 	"fmt"
+	"io"
 	"os"
 )
 
-// programm enforces use of two arguments
+// args enforces use of two arguments
 // ex: go run . one two
 func main() {
-	if len(os.Args) != 3 {
-		fmt.Println("error: two arguments not provided")
+	args(os.Args, os.Stdout)
+}
+
+// args writes a message for exactly two command-line arguments.
+// Receiving a writer as an argument makes the output easy to test.
+func args(programArgs []string, w io.Writer) {
+	if len(programArgs) != 3 {
+		fmt.Fprintln(w, "error: two arguments not provided")
 		return
 	}
-	fmt.Printf("first argument: %s\n", os.Args[1])
-	fmt.Printf("second argument: %s\n", os.Args[2])
+
+	fmt.Fprintf(w, "first argument: %s\n", programArgs[1])
+	fmt.Fprintf(w, "second argument: %s\n", programArgs[2])
 }

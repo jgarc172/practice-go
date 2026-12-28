@@ -1,16 +1,20 @@
-# How to Run or Build
+# Minimum Package
 
-This package does not contain a main function; so it cannnot be run.
+This exercise contains a package named `hello`, but it does not contain a
+`main` function. A package cannot be run directly.
 
-To Build:
+Run these commands from the repository root, in this order:
 
+```sh
+go test ./minimum-package
+go build ./minimum-package
 ```
-go build -o hello .
+
+The test command confirms that Go recognizes the package, even though it has no
+test files:
+
+```text
+?   github.com/jgarc172/practice-go/minimum-package [no test files]
 ```
 
-The resulting files:
-
-```
-$ ls
-hello  hello.go
-```
+Do not run this package with `go run`: it has no `main` function.
