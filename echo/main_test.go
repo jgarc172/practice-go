@@ -18,10 +18,10 @@ func TestEcho(t *testing.T) {
 	} {
 		t.Run(tc.name, func(t *testing.T) {
 			var output bytes.Buffer
-			echo(strings.NewReader(tc.input), &output)
+			Echo(strings.NewReader(tc.input), &output)
 
 			if got := output.String(); got != tc.want {
-				t.Errorf("echo() = %q, want %q", got, tc.want)
+				t.Errorf("Echo() = %q, want %q", got, tc.want)
 			}
 		})
 	}

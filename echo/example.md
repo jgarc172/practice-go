@@ -3,6 +3,11 @@
 This exercise prompts for one line of text and writes it back. Run these
 commands from the repository root.
 
+The exported `Echo` function accepts an `io.Reader` for input and an
+`io.Writer` for output. It first writes `Enter text: `, then reads through the
+next newline and writes the input text as well. If the input has no newline,
+it writes any remaining text before returning.
+
 ## New Concepts
 
 - `io.Reader` and `io.Writer` describe common ways to read and write data.

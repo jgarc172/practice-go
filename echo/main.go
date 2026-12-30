@@ -8,10 +8,12 @@ import (
 )
 
 func main() {
-	echo(os.Stdin, os.Stdout)
+	Echo(os.Stdin, os.Stdout)
 }
 
-func echo(r io.Reader, w io.Writer) {
+// Echo writes "Enter text: " to w, then reads one line from r and writes it
+// to w. If r ends without a newline, the remaining text is written.
+func Echo(r io.Reader, w io.Writer) {
 	reader := bufio.NewReader(r)
 	fmt.Fprint(w, "Enter text: ")
 	text, _ := reader.ReadString('\n')
